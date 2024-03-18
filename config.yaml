@@ -1,0 +1,380 @@
+baseURL: "https://jakejack13.github.io/"
+languageCode: "en-us"
+title: "Jacob Kerr"
+theme: hugo-profile
+
+outputs:
+  home:
+    - "HTML"
+    - "RSS"
+    - "JSON"
+  page:
+    - "HTML"
+    - "RSS"
+
+Paginate: 3
+enableRobotsTXT: true
+# disqusShortname: your-disqus-shortname
+# googleAnalytics: G-MEASUREMENT_ID
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+# Menus:
+    #Dropdown menu
+    # - identifier: dropdown
+    #   title: Example dropdown menu
+    #   name: Dropdown
+    #   weight: 3
+    # - identifier: dropdown1
+    #   title: example dropdown 1
+    #   name: example 1
+    #   url: /#
+    #   parent: dropdown
+    #   weight: 1
+    # - identifier: dropdown2
+    #   title: example dropdown 2
+    #   name: example 2
+    #   url: /#
+    #   parent: dropdown
+    #   weight: 2
+
+params:
+  title: "Jacob Kerr"
+  description: Text about my cool site
+  # staticPath: ""  # The path to serve the static files from
+  favicon: "/fav.png"
+
+  # Whether to serve bootstrap css and js files from CDN or not. Can be set to true, "css" or "js" to choose between
+  # serving both, only the css, or only the js files through the CDN. Any other value will make so that CDN is not used.
+  # Note the lack of "" in true, it should be of boolean type.
+  useBootstrapCDN: false
+
+  # If you want to load dynamically responsive images from Cloudinary
+  # This requires your images to be uploaded + hosted on Cloudinary
+  # Uncomment and change YOUR_CLOUD_NAME to the Cloud Name in your Cloudinary console
+  # cloudinary_cloud_name: "YOUR_CLOUD_NAME"
+  
+  # Whether to add mathjax support on all pages. Alternatively, you can opt-in per page by adding `mathjax: true` in the frontmatter.
+  mathjax: false
+
+  # Whether the fade animations on the home page will be enabled
+  animate: true
+
+  theme:
+    # disableThemeToggle: true
+    # defaultTheme: "light" # dark
+
+  font:
+    fontSize: 1rem # default: 1rem
+    fontWeight: 400 # default: 400
+    lineHeight: 1.5 # default: 1.5
+    textAlign: left # default: left
+
+  # color preference
+  # color:
+  #   textColor:
+  #   secondaryTextColor:
+  #   backgroundColor:
+  #   secondaryBackgroundColor:
+  #   primaryColor:
+  #   secondaryColor:
+
+  #   darkmode:
+  #     textColor:
+  #     secondaryTextColor:
+  #     backgroundColor:
+  #     secondaryBackgroundColor:
+  #     primaryColor:
+  #     secondaryColor:
+
+  # If you want to customize the menu, you can change it here
+  navbar:
+    align: ms-auto # Left: ms-auto | center: mx-auto | right: me-auto | Default: ms-auto
+    # brandLogo: "/logo.png" # Logo for the brand | default is the favicon variable
+    # showBrandLogo: false # Show brand logo in nav bar | default is true
+    brandName: "Jacob Kerr" # Brand name for the brand | default is the title variable
+    disableSearch: false
+    # searchPlaceholder: "Search"
+    stickyNavBar:
+      enable : true
+      showOnScrollUp : true
+    menus:
+      disableAbout: false
+      disableExperience: false
+      disableEducation: false
+      disableProjects: false
+      disableAchievements: false
+      disableContact: false
+
+  # Hero
+  hero:
+    enable: true
+    intro: "Hi, my name is"
+    title: "Jacob."
+    subtitle: "I build big things"
+    content: "I'm a Computer Science Master of Engineering student that specializes in cloud computing, distributed computing, and software engineering. I'm a backend software engineer with fullstack capabilities."
+    image: /images/headshot.jpeg
+    bottomImage:
+      enable: true
+    # roundImage: true # Make hero image circular | default false
+    button:
+      enable: true
+      name: "Resume"
+      url: "JacobKerr_CV.pdf"
+      download: true
+      newPage: false
+    socialLinks:
+      fontAwesomeIcons:
+        - icon: fab fa-github
+          url: https://github.com/jakejack13
+        - icon: fab fa-linkedin
+          url: https://linked.com/in/jacobckerr
+
+  # About
+  about:
+    enable: true
+    title: "About Me"
+    image: "/images/me.png"
+    content: |-
+      I am a software engineer with a passion for backend development. I am particularly interested in cloud computing, distributed computing, and software engineering. I enjoy working with microservice architecture and highly available systems. 
+    skills:
+      enable: true
+      title: "Here are a few technologies I've been working with recently:"
+      items:
+        - "Java"
+        - "Python"
+        - "C/C++"
+        - "JavaScript/TypeScript"
+        - "Docker"
+        - "Kubernetes"
+        - "Jersey"
+        - "Flask"
+
+  # Experience
+  experience:
+    enable: true
+    # title: "Custom Name"
+    items:
+      - job: "Software Engineering Intern"
+        company: "Addepar"
+        companyUrl: "https://addepar.com"
+        date: "May 2023 - Aug 2023"
+        content: "Created 2FA requirement exemption in both front-end and back-end capacities through developing a database migration, building new endpoints to the back-end server, and adding buttons in the front-end to facilitate user access. Worked with Java, Ember.js, Quarkus, Jersey, JOOQ, Flyway, LaunchDarkly"
+      - job: "Software Engineering Intern"
+        company: "Lockheed Martin"
+        companyUrl: "https://lockheedmartin.com"
+        date: "June 2022 - Dec 2022"
+        content: "Worked in test automation developing scripts for ensuring software met customer requirements"
+      - job: "Software Engineering Intern"
+        company: "TheTake.ai"
+        companyUrl: "https://thetake.ai"
+        date: "June 2021 - Aug 2021"
+        content: "Created scripts to collect data on production databases and wrote reports on trends found in this data to present to the engineering team. Created automated integration tests to benchmark text search algorithm used in internal company tools and proposed various improvements to the text search algorithm using database data collected."
+      - job: "Teaching Assistant"
+        company: "Cornell University"
+        companyUrl: "https://cornell.edu"
+        date: "Jan 2022 - Present"
+        content: "Teaching assistant for CS 2110: Object Oriented Design and Data Structures. Taught discussion sections and ran office hours, managed the EdStem discussion forum for course staff and students, graded exams and assignments, head grader for exams, in charge of managing and allotting extra course staff to surge consulting hours before deadlines"
+
+  # Education
+  education:
+    enable: true
+    # title: "Custom Name"
+    index: false
+    items:
+      - title: "Master of Engineering in Computer Science"
+        school:
+          name: "Cornell University"
+          url: "https://cornell.edu"
+        date: "2023 - 2024"
+        content: |-
+          Specialization in distributed computing, cloud computing, systems programming, and software engineering. As part of my MEng degree, I worked on an MEng capstone project called SPEED. More info can be found in my projects section. 
+          Part of the early admit program
+      - title: "Bachelor of Science in Computer Science"
+        school:
+          name: "Cornell University College of Engineering"
+          url: "https://cornell.edu"
+        date: "2020 - 2023"
+        GPA: "3.6 out of 4.0"
+        content: |-
+          Activities and societies: Big Red Ambassadors, Engineering Ambassadors, Association of Computer Science Undergraduates
+          Graduated Cum Laude. Minor in Operations Research and Information Engineering (ORIE)
+      - title: "High School"
+        school:
+          name: "The Bronx High School of Science"
+          url: "https://bxscience.edu"
+
+  # Achievements
+  # achievements:
+  #   enable: true
+  #   # title: "Custom Name"
+  #   items:
+  #     - title: Google kickstart runner
+  #       content: I solved all problems with optimal solution.
+  #       url: https://example.com
+  #       image: /images/achievment.jpg
+  #     - title: Facebook Hackathon Winner
+  #       content: Developed a product using Artificial Intelligence.
+  #       image: /images/achievment.jpg
+  #     - title: Hugo Profile
+  #       content: Developed a theme and getting 1K+ downloads per month.
+  #       url: "https://github.com/gurusabarish/hugo-profile"
+  #       image: /images/achievment.jpg
+  #     - title: Microsoft Imagine Runner
+  #       content: We are developed a product which can help others.
+  #     - title: Google Summer of Code
+  #       content: Contributed to a open source project.
+  #       url: https://example.com
+
+  # projects
+  projects:
+    enable: true
+    # title: "Custom Name"
+    items:
+      - title: Scalable Platform for Efficient Execution of Distributed Testing (SPEED)
+        content: My team and I created a Scalable Platform for Efficient Execution of Distributed testing. Unit tests for large projects can often take hours to run. Our team proposes a system for distributing tests across various worker nodes to increase test efficiency. The system can be integrated with CI systems such as GitLab CI and GitHub Actions. The fault-tolerant system contains a controller node that orchestrates worker nodes that run JUnit tests on Java code. The worker nodes report their findings to the controller. Once all tests are ran, test results are shown in the frontend to the user.
+        image: /images/null.png
+        badges:
+          - "Java"
+          - "Python"
+          - "Docker"
+          - "Kubernetes"
+          - "Flask"
+          - "Gradle"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/jakejack13/SPEED
+      - title: Cornell Meetup
+        content: Location-based social networking and messaging platform for college students to coordinate events and meetings with friends (featured at Cornell BOOM 2023)
+        image: /images/null.png
+        badges:
+          - "Python"
+          - "JavaScript"
+          - "Apache Kafka"
+          - "Microsoft Azure"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/MitchellGray100/CornellMeetUp
+      - title: DBMS
+        content: SQL-based database management system implemented from scratch in Java, created for CS 4321 (private repository, available upon request)
+        image: /images/null.png
+        badges:
+          - "Java"
+          - "SQL"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/MitchellGray100/DBMS
+      - title: jip
+        content: Simple compression with Huffman encoding. UNFINISHED
+        image: /images/null.png
+        badges:
+          - "C"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/jakejack13/jip
+      - title: sos
+        content: Minimalistic operating system designed to run on a Raspberry Pi 4
+        image: /images/null.png
+        badges:
+          - "C"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/jakejack13/sos
+      - title: egos
+        content: Operating system that runs in userspace on a host OS, created for CS 4411 (private repository, available upon request)
+        image: /images/null.png
+        badges:
+          - "C"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/MitchellGray100/egos
+      - title: JayJay
+        content: A Discord bot built with discord.py, the original iteration of the JayJay Project
+        image: /images/null.png
+        badges:
+          - "Python"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/jakejack13/JayJay-Bot
+      - title: JayJayAlerts
+        content: A Twitch alerts and animations service, created for and by https://twitch.tv/JakeJack. UNFINISHED
+        image: /images/null.png
+        badges:
+          - "JavaScript"
+          - "Docker"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/jakejack13/JayJayAlerts
+      - title: UNO
+        content: Command line based uno in OCaml, created for CS 3110
+        image: /images/null.png
+        badges:
+          - "OCaml"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/jakejack13/uno
+      - title: gachapy
+        content: Gacha engine for developing gacha games in Python
+        image: /images/null.png
+        badges:
+          - "Python"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/jakejack13/gachapy
+      - title: Critterworld
+        content: Animal simulation with programmable animal behavior, created for CS 2112 (private repository, available upon request)
+        image: /images/null.png
+        badges:
+          - "Java"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/MitchellGray100/Critter-World-README
+
+  #Contact
+  contact:
+    enable: true
+    # title: "Custom Name"
+    content: Feel free to email me to ask any questions you may have or just say hi!
+    btnName: Email me
+    btnLink: mailto:jck268@cornell.edu
+    # formspree:
+    #   enable: true # `contact.email` value will be ignored
+    #   formId: abcdefgh # Take it from your form's endpoint, like 'https://formspree.io/f/abcdefgh'
+    #   emailCaption: "Enter your email address"
+    #   messageCaption: "Enter your message here"
+
+  footer:
+    socialNetworks:
+      github: https://github.com/jakejack13
+      linkedin: https://linkedin.com/in/jacobckerr
+
+  # List pages like blogs and posts
+  listPages:
+    disableFeaturedImage: false
+
+  # Single pages like blog and post
+  singlePages:
+    readTime:
+      enable: true
+      content: "min read"
+    scrollprogress:
+      enable: true
+
+  # For translations
+  terms:
+    read: "Read"
+    toc: "Table Of Contents"
+    copyright: "All rights reserved"
+    pageNotFound: "Page not found"
+    emailText: "Check out this site"
+
+  datesFormat:
+    article: "Jan 2, 2006"
+    articleList: "Jan 2, 2006"
+    articleRecent: "Jan 2, 2006"
+
+  #customScripts: -| # You can add custom scripts which will be added before </body> tag
+  #  <script type="text/javascript"><!-- any script here --></script>
